@@ -1,0 +1,36 @@
+
+media:
+  input: images
+  output: /images
+
+content:
+  - name: website
+    label: Website Content
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: hero
+        label: Hero
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small Heading
+            type: string
+          - name: heading
+            label: Main Heading
+            type: string
+          - name: description
+            label: Description
+            type: text
+
+      - name: about
+        label: About
+        type: object
+        fields:
+          - name: lead
+            label: Introduction
+            type: text
+          - name: description
+            label: Description
+            type: text
