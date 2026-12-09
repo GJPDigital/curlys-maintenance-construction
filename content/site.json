@@ -1,4 +1,3 @@
-
 {
   "hero": {
     "eyebrow": "Building & Property Maintenance",
@@ -6,13 +5,14 @@
     "description": "Carpentry, property maintenance, building restorations, decks and renovations across the Lockyer Valley, Ipswich and Toowoomba regions."
   },
   "about": {
-  "lead": "With 23 years in the trade, we're experienced in everything from everyday repairs to renovations, new builds and restoring older properties.",
-  "description": "Nick is a trade-qualified carpenter and builder who takes pride in doing work properly. Restoring older and heritage properties is a particular interest, with an emphasis on sound workmanship and preserving their original character wherever possible."
-},
+    "lead": "With 27 years in the trade, we're experienced in everything from everyday repairs to renovations, new builds and restoring older properties.",
+    "description": "Nick is a trade-qualified carpenter and builder who takes pride in doing work properly. Restoring older and heritage properties is a particular interest, with an emphasis on sound workmanship and preserving their original character wherever possible."
+  },
   "services": [
     {
       "title": "Property Maintenance",
-"description": "Repairs and upkeep for houses and units, including damaged timber, plaster repairs and pre-sale or pre-lease touch-ups.",      "image": "images/timber-framed-double-gates.webp",
+      "description": "Repairs and upkeep for houses and units, including damaged timber, plaster repairs and pre-sale or pre-lease touch-ups.",
+      "image": "images/timber-framed-double-gates.webp",
       "alt": "Timber-framed double gates",
       "items": [
         "General building repairs",
@@ -22,7 +22,8 @@
     },
     {
       "title": "Building Restorations",
-"description": "Repairing and restoring older buildings, with care taken to retain their original character wherever possible.",      "image": "images/rustic-timber-building.webp",
+      "description": "Repairing and restoring older buildings, with care taken to retain their original character wherever possible.",
+      "image": "images/rustic-timber-building.webp",
       "alt": "Rustic timber building",
       "items": [
         "Building repairs",
@@ -32,7 +33,8 @@
     },
     {
       "title": "Decks & Renovations",
-"description": "Decks, verandahs, stairs, outdoor structures, renovations and small extensions.",      "image": "images/timber-pergola-verandah.webp",
+      "description": "Decks, verandahs, stairs, outdoor structures, renovations and small extensions.",
+      "image": "images/timber-pergola-verandah.webp",
       "alt": "Timber pergola and verandah",
       "items": [
         "Decks and verandahs",
@@ -72,18 +74,17 @@
       "alt": "Rustic timber building exterior",
       "caption": "Rustic Timber Building"
     },
-        {
-  "image": "images/interior-living-dining-area.webp",
-  "alt": "Bright interior living and dining area with sliding glass doors opening onto a balcony",
-  "caption": "Interior Living & Dining Area"
-},
-{
-  "image": "images/timber-floor-restoration-progress.webp",
-  "alt": "Timber flooring work in progress",
-  "caption": "Timber Flooring Work"
-}
+    {
+      "image": "images/interior-living-dining-area.webp",
+      "alt": "Bright interior living and dining area with sliding glass doors opening onto a balcony",
+      "caption": "Interior Living & Dining Area"
+    },
+    {
+      "image": "images/timber-floor-restoration-progress.webp",
+      "alt": "Timber flooring work in progress",
+      "caption": "Timber Flooring Work"
+    }
   ],
-
   "serviceAreas": [
     "Lockyer Valley",
     "Greater Ipswich",
