@@ -1,0 +1,78 @@
+
+media:
+  input: images
+  output: images
+
+content:
+  - name: website
+    label: Website Content
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small Heading
+            type: string
+          - name: heading
+            label: Main Heading
+            type: text
+          - name: description
+            label: Description
+            type: text
+
+      - name: about
+        label: About
+        type: object
+        fields:
+          - name: lead
+            label: Introduction
+            type: text
+          - name: description
+            label: About the Business
+            type: text
+
+      - name: services
+        label: Services
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Service Title
+            type: string
+          - name: description
+            label: Service Description
+            type: text
+          - name: image
+            label: Service Photo
+            type: image
+          - name: alt
+            label: Image Description
+            type: string
+          - name: items
+            label: Included Work
+            type: string
+            list: true
+
+      - name: projects
+        label: Project Gallery
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Project Photo
+            type: image
+          - name: alt
+            label: Image Description
+            type: string
+          - name: caption
+            label: Photo Caption
+            type: string
+
+      - name: serviceAreas
+        label: Service Areas
+        type: string
+        list: true
