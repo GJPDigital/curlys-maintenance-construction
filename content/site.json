@@ -1,0 +1,94 @@
+
+{
+  "hero": {
+    "eyebrow": "Building & Property Maintenance",
+    "heading": "Practical building and property maintenance, backed by experience.",
+    "description": "Carpentry, property maintenance, building restorations, decks and renovations across the Lockyer Valley, Ipswich and Toowoomba regions."
+  },
+  "about": {
+  "lead": "With 23 years in the trade, we're experienced in everything from everyday repairs to renovations, new builds and restoring older properties.",
+  "description": "Nick is a trade-qualified carpenter and builder who takes pride in doing work properly. Restoring older and heritage properties is a particular interest, with an emphasis on sound workmanship and preserving their original character wherever possible."
+},
+  "services": [
+    {
+      "title": "Property Maintenance",
+"description": "Repairs and upkeep for houses and units, including damaged timber, plaster repairs and pre-sale or pre-lease touch-ups.",      "image": "images/timber-framed-double-gates.webp",
+      "alt": "Timber-framed double gates",
+      "items": [
+        "General building repairs",
+        "Property upkeep",
+        "Pre-sale and pre-lease maintenance"
+      ]
+    },
+    {
+      "title": "Building Restorations",
+"description": "Repairing and restoring older buildings, with care taken to retain their original character wherever possible.",      "image": "images/rustic-timber-building.webp",
+      "alt": "Rustic timber building",
+      "items": [
+        "Building repairs",
+        "Timber restoration work",
+        "Improvements to existing structures"
+      ]
+    },
+    {
+      "title": "Decks & Renovations",
+"description": "Decks, verandahs, stairs, outdoor structures, renovations and small extensions.",      "image": "images/timber-pergola-verandah.webp",
+      "alt": "Timber pergola and verandah",
+      "items": [
+        "Decks and verandahs",
+        "Outdoor timber structures",
+        "Carpentry and renovations"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "image": "images/timber-pergola-verandah.webp",
+      "alt": "Timber pergola and verandah",
+      "caption": "Timber Pergola & Verandah"
+    },
+    {
+      "image": "images/timber-deck-balustrade.webp",
+      "alt": "Timber deck and balustrade",
+      "caption": "Timber Deck & Balustrade"
+    },
+    {
+      "image": "images/timber-staircase-balustrade.webp",
+      "alt": "Timber staircase with cable balustrade",
+      "caption": "Timber Staircase & Balustrade"
+    },
+    {
+      "image": "images/timber-framed-double-gates.webp",
+      "alt": "Timber-framed double gates",
+      "caption": "Timber-Framed Gates"
+    },
+    {
+      "image": "images/timber-pergola-outdoor-area.webp",
+      "alt": "Outdoor timber pergola structure",
+      "caption": "Outdoor Timber Structure"
+    },
+    {
+      "image": "images/rustic-timber-building.webp",
+      "alt": "Rustic timber building exterior",
+      "caption": "Rustic Timber Building"
+    },
+        {
+  "image": "images/interior-living-dining-area.webp",
+  "alt": "Bright interior living and dining area with sliding glass doors opening onto a balcony",
+  "caption": "Interior Living & Dining Area"
+},
+{
+  "image": "images/timber-floor-restoration-progress.webp",
+  "alt": "Timber flooring work in progress",
+  "caption": "Timber Flooring Work"
+}
+  ],
+
+  "serviceAreas": [
+    "Lockyer Valley",
+    "Greater Ipswich",
+    "Toowoomba",
+    "Darling Downs",
+    "South-western Brisbane"
+  ]
+}
