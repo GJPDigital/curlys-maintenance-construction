@@ -1552,3 +1552,17 @@ body.lightbox-open {
     transition: none;
   }
 }
+/* Mobile project gallery */
+@media (max-width: 600px) {
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .projects-grid .project-item {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    min-width: 0;
+    width: 100%;
+  }
+}
