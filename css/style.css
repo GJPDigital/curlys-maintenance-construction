@@ -1566,3 +1566,7 @@ body.lightbox-open {
     width: 100%;
   }
 }
+/* Preserve paragraph breaks in About description */
+#about-description {
+  white-space: pre-line;
+}

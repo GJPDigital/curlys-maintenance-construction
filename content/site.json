@@ -4,10 +4,12 @@
     "heading": "Practical building and property maintenance, backed by experience.",
     "description": "Carpentry, property maintenance, building restorations, decks and renovations across the Lockyer Valley, Ipswich and Toowoomba regions."
   },
-  "about": {
-    "lead": "With 23 years in the trade, we're experienced in everything from everyday repairs to renovations, new builds and restoring older properties.",
-    "description": "Nick is a trade-qualified carpenter and builder with a particular interest in restoring older and heritage properties.\n\nWhether you know exactly what you want or aren't sure where to start, Nick can offer advice on planning, preparation and any approvals that may be needed. He'll also work with your budget to help prioritise the work and make the most of what's available."
-  },
+  
+"about": {
+  "lead": "With 23 years of experience behind the business, Curlys Maintenance & Construction takes on everything from everyday repairs and property maintenance to renovations and restoring older homes.",
+  "description": "Nick is a trade-qualified carpenter and builder with a particular passion for restoring older and heritage properties. Having learnt his trade with an emphasis on reliability, durability and quality workmanship, he believes in doing things properly.\n\nNot sure where to start with a project? Curlys can help with practical advice on planning, preparation and approvals, as well as working out what's achievable within your budget."
+},
+
   "services": [
     {
       "title": "Property Maintenance",
