@@ -13,8 +13,7 @@
   "services": [
     {
       "title": "Property Maintenance",
-      "description": "Repairs and upkeep for houses and units, including damaged timber, plaster repairs and pre-sale or pre-lease touch-ups.",
-      "image": "images/timber-framed-double-gates.webp",
+"description": "No job too small. From minor repairs and general upkeep to damaged timber, plaster repairs and pre-sale or pre-lease touch-ups, we're happy to help with the smaller jobs around your property.",      "image": "images/timber-framed-double-gates.webp",
       "alt": "Timber-framed double gates",
       "items": [
         "General building repairs",
